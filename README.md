@@ -66,7 +66,3 @@
 Los cuadernos están hechos para **Google Colab**: súbelos a [colab.research.google.com](https://colab.research.google.com) o ábrelos directamente desde GitHub. Los datasets se descargan dentro del propio cuaderno.
 
 ---
-
-<p align="center">
-  <b>David Segura Sánchez</b> · <a href="https://github.com/dsegura201">@dsegura201</a>
-</p>
